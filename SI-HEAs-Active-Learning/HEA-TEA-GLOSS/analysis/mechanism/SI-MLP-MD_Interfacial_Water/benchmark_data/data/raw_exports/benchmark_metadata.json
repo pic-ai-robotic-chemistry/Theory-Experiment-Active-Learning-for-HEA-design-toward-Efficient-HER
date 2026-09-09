@@ -1,0 +1,11 @@
+{
+  "dft_dir": "hea_water_k2_dft_benchmark_export",
+  "mace_dir": "hea_water_k2_mace_static_export",
+  "n_dft_cases": 34,
+  "n_mace_cases": 34,
+  "n_common_cases": 34,
+  "n_matched_force_rows": 10370,
+  "missing_in_mace": [],
+  "missing_in_dft": [],
+  "note": "Force errors are MACE minus DFT. Force component MAE/RMSE uses x/y/z components; vector error norm uses per-atom vector difference magnitude."
+}

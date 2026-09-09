@@ -1,0 +1,16 @@
+{
+  "project": "hea_water_k2_mace_benchmark_sc",
+  "name_contains": [
+    "hea_water_k2_mace_dft_static_sp_final_d3_n4",
+    "hea_water_k2_mace_dft_static_sp_final_d3_remain30"
+  ],
+  "n_docs_total_in_project": 34,
+  "n_docs_matching_filter": 34,
+  "n_docs_exported": 34,
+  "outputs": {
+    "summary_csv": "hea_water_k2_dft_benchmark_export/hea_water_k2_dft_static_summary.csv",
+    "forces_csv": "hea_water_k2_dft_benchmark_export/hea_water_k2_dft_forces_by_atom.csv",
+    "npz_file": "hea_water_k2_dft_benchmark_export/hea_water_k2_dft_arrays.npz"
+  },
+  "note": "DFT energies and forces exported from atomate2 VASP TaskDocument. Forces are in eV/Angstrom. Atom order follows the input/output structure stored by atomate2."
+}

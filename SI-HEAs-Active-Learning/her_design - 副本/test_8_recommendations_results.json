@@ -1,0 +1,131 @@
+{
+  "summary": {
+    "total_recommendations": 8,
+    "best_fitness": 0.15859678775447478,
+    "worst_fitness": 0.2851201726976865,
+    "average_fitness": 0.24198964830697073,
+    "average_diversity": 0.013527557257148791
+  },
+  "recommendations": [
+    {
+      "rank": 1,
+      "fitness": 0.15859678775447478,
+      "diversity_score": 0.012115162087273815,
+      "element_ratios": {
+        "Ir": 0.23,
+        "Mn": 0.22,
+        "Cr": 0.2,
+        "Fe": 0.19,
+        "Co": 0.17
+      },
+      "sum_ratios": 1.0,
+      "constraints_satisfied": true
+    },
+    {
+      "rank": 2,
+      "fitness": 0.2734102321846086,
+      "diversity_score": 0.026212038468317492,
+      "element_ratios": {
+        "Ir": 0.21,
+        "Mn": 0.23,
+        "Cr": 0.18,
+        "Fe": 0.2,
+        "Co": 0.18
+      },
+      "sum_ratios": 1.0,
+      "constraints_satisfied": true
+    },
+    {
+      "rank": 3,
+      "fitness": 0.2851201726976865,
+      "diversity_score": 0.012637792012099792,
+      "element_ratios": {
+        "Ir": 0.23,
+        "Mn": 0.22,
+        "Cr": 0.19,
+        "Fe": 0.19,
+        "Co": 0.17
+      },
+      "sum_ratios": 1.0,
+      "constraints_satisfied": true
+    },
+    {
+      "rank": 4,
+      "fitness": 0.27631767086984454,
+      "diversity_score": 0.011522976180638082,
+      "element_ratios": {
+        "Ir": 0.22,
+        "Mn": 0.22,
+        "Cr": 0.2,
+        "Fe": 0.19,
+        "Co": 0.17
+      },
+      "sum_ratios": 1.0,
+      "constraints_satisfied": true
+    },
+    {
+      "rank": 5,
+      "fitness": 0.23653951385527167,
+      "diversity_score": 0.013118869880586304,
+      "element_ratios": {
+        "Ir": 0.23,
+        "Mn": 0.22,
+        "Cr": 0.2,
+        "Fe": 0.19,
+        "Co": 0.16
+      },
+      "sum_ratios": 1.0000000000000002,
+      "constraints_satisfied": true
+    },
+    {
+      "rank": 6,
+      "fitness": 0.2143024574029709,
+      "diversity_score": 0.012073610893899165,
+      "element_ratios": {
+        "Ir": 0.23,
+        "Mn": 0.23,
+        "Cr": 0.19,
+        "Fe": 0.19,
+        "Co": 0.17
+      },
+      "sum_ratios": 1.0,
+      "constraints_satisfied": true
+    },
+    {
+      "rank": 7,
+      "fitness": 0.22324568994450678,
+      "diversity_score": 0.009593822310485767,
+      "element_ratios": {
+        "Ir": 0.23,
+        "Mn": 0.22,
+        "Cr": 0.19,
+        "Fe": 0.19,
+        "Co": 0.17
+      },
+      "sum_ratios": 1.0000000000000002,
+      "constraints_satisfied": true
+    },
+    {
+      "rank": 8,
+      "fitness": 0.268384661746402,
+      "diversity_score": 0.010946186223889903,
+      "element_ratios": {
+        "Ir": 0.23,
+        "Mn": 0.22,
+        "Cr": 0.2,
+        "Fe": 0.19,
+        "Co": 0.17
+      },
+      "sum_ratios": 1.0,
+      "constraints_satisfied": true
+    }
+  ],
+  "parameters": {
+    "population_size": 50,
+    "n_generations": 20,
+    "crossover_prob": 0.8,
+    "mutation_prob": 0.2,
+    "min_ratio": 0.05,
+    "max_ratio": 0.35
+  }
+}

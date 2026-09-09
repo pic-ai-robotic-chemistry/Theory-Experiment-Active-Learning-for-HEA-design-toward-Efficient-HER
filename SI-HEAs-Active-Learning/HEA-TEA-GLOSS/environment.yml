@@ -1,0 +1,24 @@
+name: hea-analysis
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - scikit-learn
+  - openpyxl
+  - seaborn
+  - statsmodels
+  - pip
+  - pip:
+      - torch
+      - umap-learn
+      - shap
+      - xgboost
+      - lightgbm
+      - python-ternary
+      - cuspy
+# Proposed analysis environment, not a recovered historical lockfile.
+# DFT/MD execution requires separate VASP/MACE/atomate2 environments.

@@ -1,0 +1,5 @@
+﻿System,DCD case,Nearest-contact motif,Selected R2 water,Nearest metal contacts,d(M-O/H) (A),Vgap (A3),V(Delta rho+ >= +0.0025) (A3),Integral_gap Delta rho+ dV (arb.),Integral_gap Delta rho dV (arb.),Integral_gap |Delta rho| dV (arb.)
+EA,EA_CuPt_rank001_seed33_frame6020,O-Cu/H-Cu,Atom 215 O17,O-Cu39; H1-Cu39; H2-Cu39,O-Cu39: 3.20; H1-Cu39: 2.45; H2-Cu39: 3.99,8.03,4.72,233.32,100.53,366.11
+OPT,OPT_CuPt_rank001_seed11_frame2550,O-Cu/H-Cu,Atom 203 O34,O-Cu19; H1-Pt280; H2-Cu19,O-Cu19: 3.07; H1-Pt280: 3.88; H2-Cu19: 2.30,11.75,6.94,292.29,132.83,451.74
+EA,EA_IrPt_rank001_seed22_frame3370,O-Pt/H-Pt,Atom 260 O62,O-Pt292; H1-Pt292; H2-Pt292,O-Pt292: 3.18; H1-Pt292: 3.32; H2-Pt292: 2.30,7.73,4.38,192.12,65.23,319.01
+OPT,OPT_IrPt_rank001_seed11_frame6820,O-Pt/H-Pt,Atom 203 O34,O-Pt280; H1-Pt280; H2-Pt280,O-Pt280: 3.09; H1-Pt280: 3.04; H2-Pt280: 2.19,7.18,4.09,250.63,77.74,423.53

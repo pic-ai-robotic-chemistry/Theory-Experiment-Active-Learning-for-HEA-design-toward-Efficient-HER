@@ -1,0 +1,13 @@
+﻿System,DCD case,Selected R2 water,Water atom,Water atom no. (VESTA),Nearest metal,d(M-water atom) (A),Vgap (A3),V(Delta rho+ >= +0.0025) (A3),Integral_gap Delta rho+ dV (arb.),Integral_gap Delta rho dV (arb.),Integral_gap |Delta rho| dV (arb.)
+EA,EA_CuPt_rank001_seed33_frame6020,Atom 215 O17,O,215,Cu39,3.2,5.02,3.28,93.84,55.26,132.41
+EA,EA_CuPt_rank001_seed33_frame6020,Atom 215 O17,H1,134,Cu39,2.45,3.53,3.07,68.62,65.08,72.17
+EA,EA_CuPt_rank001_seed33_frame6020,Atom 215 O17,H2,141,Cu39,3.99,6.61,3.87,207.36,78.69,336.04
+OPT,OPT_CuPt_rank001_seed11_frame2550,Atom 203 O34,O,203,Cu19,3.07,4.76,2.85,100.56,49.16,151.96
+OPT,OPT_CuPt_rank001_seed11_frame2550,Atom 203 O34,H1,117,Pt280,3.88,6.39,3.39,164.13,42.59,285.68
+OPT,OPT_CuPt_rank001_seed11_frame2550,Atom 203 O34,H2,116,Cu19,2.3,3.21,2.75,87.76,84.3,91.22
+EA,EA_IrPt_rank001_seed22_frame3370,Atom 260 O62,O,260,Pt292,3.18,4.98,3.03,136.81,54.79,218.82
+EA,EA_IrPt_rank001_seed22_frame3370,Atom 260 O62,H1,146,Pt292,3.32,5.26,2.84,114.76,36.54,192.98
+EA,EA_IrPt_rank001_seed22_frame3370,Atom 260 O62,H2,142,Pt292,2.3,3.22,2.88,133.12,127.23,139.0
+OPT,OPT_IrPt_rank001_seed11_frame6820,Atom 203 O34,O,203,Pt280,3.09,4.81,2.77,206.06,61.16,350.97
+OPT,OPT_IrPt_rank001_seed11_frame6820,Atom 203 O34,H1,117,Pt280,3.04,4.68,2.68,132.03,50.62,213.43
+OPT,OPT_IrPt_rank001_seed11_frame6820,Atom 203 O34,H2,116,Pt280,2.19,2.99,2.61,177.35,167.12,187.58

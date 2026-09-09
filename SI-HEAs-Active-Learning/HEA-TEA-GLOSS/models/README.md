@@ -1,0 +1,1 @@
+No final Au-Cu-Pd-Pt-Ir closed-loop checkpoints were identified in the supplied core implementation. Unrelated alternate-system weights are not substituted. Record architecture, round, data IDs and environment when depositing the final checkpoints.

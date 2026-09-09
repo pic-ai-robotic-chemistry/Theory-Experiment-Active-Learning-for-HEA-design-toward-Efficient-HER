@@ -1,0 +1,23 @@
+{
+  "model": "mlp",
+  "best_mse": 0.005537756718695164,
+  "best_params": {
+    "lr": 0.003006235693572249,
+    "weight_decay": 4.452810166265694e-05,
+    "batch_size": 8,
+    "hidden_sizes": [
+      128,
+      128,
+      128
+    ],
+    "dropout": 0.2,
+    "activation": "relu",
+    "batch_norm": false
+  },
+  "best_metrics": {
+    "mse": 0.005537756718695164,
+    "mae": 0.06045602634549141,
+    "rmse": 0.07441610523734203,
+    "r2": 0.38874363371421783
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "panel_a_counts": {
+    "GA": 120,
+    "GLOSS": 120
+  },
+  "panel_a_file_batches": [
+    1,
+    2,
+    3
+  ],
+  "panel_b_display_stages": [
+    1,
+    2,
+    3
+  ],
+  "panel_b_file_batches": [
+    2,
+    3,
+    4
+  ],
+  "panel_c_display_stages": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "panel_c_file_batches": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "panel_d_training_budgets": [
+    0,
+    40,
+    80,
+    120
+  ],
+  "panel_d_recommended_counts": [
+    40,
+    80,
+    120,
+    160
+  ],
+  "panel_label_pt": 12,
+  "spines": "all four",
+  "ticks": "inward on bottom and left only",
+  "raster_dpi": 1800,
+  "png_dpi": 1200,
+  "figure_size_inches": [
+    7.0866,
+    5.42
+  ],
+  "row_gap_mm": 11.264401153153154,
+  "original_row_gap_mm": 23.560928487804876,
+  "panel_height_mm": 51.20182342342341,
+  "coverage_reference_points": 20000,
+  "reference_seed": 42,
+  "legend_axes_bbox": [
+    0.01658431751042988,
+    0.5495669440352763,
+    0.4924816254820472,
+    0.426476126690574
+  ],
+  "scipy_version": "1.18.1",
+  "p_value_display": "Asymptotic P values in scientific notation; no inequality rounding"
+}

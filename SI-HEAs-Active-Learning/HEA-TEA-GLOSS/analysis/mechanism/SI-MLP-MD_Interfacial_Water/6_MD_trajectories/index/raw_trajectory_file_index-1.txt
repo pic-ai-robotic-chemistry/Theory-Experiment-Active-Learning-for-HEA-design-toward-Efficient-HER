@@ -1,0 +1,7 @@
+0/k0/hea111_small.xyz
+0/k2/hea111_small.xyz
+0/k4/hea111_small.xyz
+1/k0/hea111_small.xyz
+1/k2/hea111_small.xyz
+1/k4/hea111_small.xyz
+1/k4/.ipynb_checkpoints/hea111_small-checkpoint.xyz

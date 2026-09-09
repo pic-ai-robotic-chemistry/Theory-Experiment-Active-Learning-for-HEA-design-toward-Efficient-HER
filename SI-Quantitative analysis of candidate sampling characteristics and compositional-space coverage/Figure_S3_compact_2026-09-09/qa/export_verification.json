@@ -1,0 +1,72 @@
+{
+  "source_data": {
+    "S3a_compositions.csv": {
+      "identical": true,
+      "sha256": "2848f62f9a35cbdd6554ad4dc68f3658aad7df98af1dceee7e193fddc02f521f"
+    },
+    "S3b_novelty_distance.csv": {
+      "identical": true,
+      "sha256": "323c47cf9575b8d4dc402ecdb6ccde42879326adc63452c2f3c94c640d4cfb61"
+    },
+    "S3b_statistics.csv": {
+      "identical": true,
+      "sha256": "04c26d5c64011ba68761be9568b6971d1ab0dfc5f36a0aa0182da0df4e70d794"
+    },
+    "S3c_pairwise_distance.csv": {
+      "identical": true,
+      "sha256": "f04e633da02eeb672afc06fe610c4fb3740d579a7d882290b11c0d9c53a702b7"
+    },
+    "S3d_coverage_curve.csv": {
+      "identical": true,
+      "sha256": "98b8a809b5eb1811b361c984c4c27a6eca68fac04229807d5a9c1a3eaa3fa43f"
+    }
+  },
+  "rasters": {
+    "Figure_S3.tiff": {
+      "pixels": [
+        12755,
+        9756
+      ],
+      "dpi": [
+        1800.0,
+        1800.0
+      ],
+      "mode": "RGBA",
+      "compression": "tiff_lzw",
+      "bytes": 18989502
+    },
+    "Figure_S3.png": {
+      "pixels": [
+        8503,
+        6504
+      ],
+      "dpi": [
+        1199.9976,
+        1199.9976
+      ],
+      "mode": "RGBA",
+      "compression": null,
+      "bytes": 5322567
+    },
+    "Figure_S3_preview.png": {
+      "pixels": [
+        2125,
+        1626
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "mode": "RGBA",
+      "compression": null,
+      "bytes": 757204
+    }
+  },
+  "pdf": {
+    "pages": 1,
+    "width_mm": 179.99963963826497,
+    "height_mm": 137.6679965549045,
+    "selectable_text": true,
+    "embedded_raster_images": 0
+  }
+}

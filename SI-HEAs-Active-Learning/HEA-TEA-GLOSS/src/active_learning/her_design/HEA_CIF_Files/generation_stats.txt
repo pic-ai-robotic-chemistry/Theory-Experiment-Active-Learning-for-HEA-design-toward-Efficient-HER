@@ -1,0 +1,11 @@
+高熵合金CIF文件生成统计
+=============================
+生成时间: 2025-07-21 15:01:24
+元素列表: Pt, Pd, Ir, Ru, Fe, Co, Ni, Cu, Mn, Cr
+组合数量: 45
+每组合文件数: 10
+总文件数: 450
+输出目录: HEA_CIF_Files
+
+元素组合列表:
+ 1. Pt-Pd-Ir-Ru-Fe-Co-Ni-Cu\n 2. Pt-Pd-Ir-Ru-Fe-Co-Ni-Mn\n 3. Pt-Pd-Ir-Ru-Fe-Co-Ni-Cr\n 4. Pt-Pd-Ir-Ru-Fe-Co-Cu-Mn\n 5. Pt-Pd-Ir-Ru-Fe-Co-Cu-Cr\n 6. Pt-Pd-Ir-Ru-Fe-Co-Mn-Cr\n 7. Pt-Pd-Ir-Ru-Fe-Ni-Cu-Mn\n 8. Pt-Pd-Ir-Ru-Fe-Ni-Cu-Cr\n 9. Pt-Pd-Ir-Ru-Fe-Ni-Mn-Cr\n10. Pt-Pd-Ir-Ru-Fe-Cu-Mn-Cr\n11. Pt-Pd-Ir-Ru-Co-Ni-Cu-Mn\n12. Pt-Pd-Ir-Ru-Co-Ni-Cu-Cr\n13. Pt-Pd-Ir-Ru-Co-Ni-Mn-Cr\n14. Pt-Pd-Ir-Ru-Co-Cu-Mn-Cr\n15. Pt-Pd-Ir-Ru-Ni-Cu-Mn-Cr\n16. Pt-Pd-Ir-Fe-Co-Ni-Cu-Mn\n17. Pt-Pd-Ir-Fe-Co-Ni-Cu-Cr\n18. Pt-Pd-Ir-Fe-Co-Ni-Mn-Cr\n19. Pt-Pd-Ir-Fe-Co-Cu-Mn-Cr\n20. Pt-Pd-Ir-Fe-Ni-Cu-Mn-Cr\n21. Pt-Pd-Ir-Co-Ni-Cu-Mn-Cr\n22. Pt-Pd-Ru-Fe-Co-Ni-Cu-Mn\n23. Pt-Pd-Ru-Fe-Co-Ni-Cu-Cr\n24. Pt-Pd-Ru-Fe-Co-Ni-Mn-Cr\n25. Pt-Pd-Ru-Fe-Co-Cu-Mn-Cr\n26. Pt-Pd-Ru-Fe-Ni-Cu-Mn-Cr\n27. Pt-Pd-Ru-Co-Ni-Cu-Mn-Cr\n28. Pt-Pd-Fe-Co-Ni-Cu-Mn-Cr\n29. Pt-Ir-Ru-Fe-Co-Ni-Cu-Mn\n30. Pt-Ir-Ru-Fe-Co-Ni-Cu-Cr\n31. Pt-Ir-Ru-Fe-Co-Ni-Mn-Cr\n32. Pt-Ir-Ru-Fe-Co-Cu-Mn-Cr\n33. Pt-Ir-Ru-Fe-Ni-Cu-Mn-Cr\n34. Pt-Ir-Ru-Co-Ni-Cu-Mn-Cr\n35. Pt-Ir-Fe-Co-Ni-Cu-Mn-Cr\n36. Pt-Ru-Fe-Co-Ni-Cu-Mn-Cr\n37. Pd-Ir-Ru-Fe-Co-Ni-Cu-Mn\n38. Pd-Ir-Ru-Fe-Co-Ni-Cu-Cr\n39. Pd-Ir-Ru-Fe-Co-Ni-Mn-Cr\n40. Pd-Ir-Ru-Fe-Co-Cu-Mn-Cr\n41. Pd-Ir-Ru-Fe-Ni-Cu-Mn-Cr\n42. Pd-Ir-Ru-Co-Ni-Cu-Mn-Cr\n43. Pd-Ir-Fe-Co-Ni-Cu-Mn-Cr\n44. Pd-Ru-Fe-Co-Ni-Cu-Mn-Cr\n45. Ir-Ru-Fe-Co-Ni-Cu-Mn-Cr\n

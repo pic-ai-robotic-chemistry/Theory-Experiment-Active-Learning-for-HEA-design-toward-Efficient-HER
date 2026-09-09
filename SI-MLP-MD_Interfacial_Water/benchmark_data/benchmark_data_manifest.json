@@ -1,0 +1,24 @@
+{
+  "target": "/Users/jzz/Downloads/1_特任副/a_项目/ljp/to_ljp-HE_HER/benchmark_data",
+  "benchmark_dir": "hea_water_k2_mace_vs_dft_benchmark",
+  "dft_dir": "hea_water_k2_dft_benchmark_export",
+  "mace_dir": "hea_water_k2_mace_static_export",
+  "n_atoms": 10370,
+  "n_components": 31110,
+  "global_force_component_MAE_eV_A": 0.1274770476701078,
+  "global_force_component_RMSE_eV_A": 0.1597532507483461,
+  "figures_png": [
+    "fig1_force_component_parity.png",
+    "fig2_force_norm_parity.png",
+    "fig3_element_force_mae_rmse.png",
+    "fig4_case_force_mae.png",
+    "fig5_force_vector_error_distribution.png"
+  ],
+  "figures_pdf": [
+    "fig1_force_component_parity.pdf",
+    "fig2_force_norm_parity.pdf",
+    "fig3_element_force_mae_rmse.pdf",
+    "fig4_case_force_mae.pdf",
+    "fig5_force_vector_error_distribution.pdf"
+  ]
+}

@@ -1,0 +1,9 @@
+case,required_oh_pair_for_final_DCD,DCD_selection_rule,water_id,O_index,H1_index,H2_index,VESTA_O_label,VESTA_H1_label,VESTA_H2_label,OH_pair,nearest_MH_A,nearest_MO_A,nHB,is_K_associated,O_nearest_M_element,H_nearest_M_element
+EA_CuPt_rank001_seed33_frame6020,O-Cu/H-Pt,exclude K-associated + required OH_pair + min nearest_MH_A,16,214,133,140,O17,H95,H102,O-Cu/H-Pt,2.4528676954922606,3.200304603788814,2,False,Cu,Pt
+OPT_CuPt_rank001_seed11_frame2550,O-Cu/H-Pt,exclude K-associated + required OH_pair + min nearest_MH_A,33,202,116,115,O34,H97,H96,O-Cu/H-Pt,2.2964047338713964,3.067560620376036,2,False,Cu,Pt
+EA_IrPt_rank001_seed22_frame3370,O-Ir/H-Pt,exclude K-associated + required OH_pair + min nearest_MH_A,61,259,145,141,O62,H107,H103,O-Ir/H-Pt,2.303598528014208,3.177076745259974,2,False,Ir,Pt
+OPT_IrPt_rank001_seed11_frame6820,O-Ir/H-Pt,exclude K-associated + required OH_pair + min nearest_MH_A,33,202,116,115,O34,H97,H96,O-Ir/H-Pt,2.187067268934496,3.094526171274185,2,False,Ir,Pt
+EA_PtPt_rank001_seed22_frame6480,,exclude K-associated + required OH_pair + min nearest_MH_A,9,207,175,169,O10,H137,H131,O-Pt/H-Pt,2.166256389103481,3.060207149952258,2,False,Pt,Pt
+OPT_PtPt_rank001_seed33_frame1380,,exclude K-associated + required OH_pair + min nearest_MH_A,12,181,127,128,O13,H108,H109,O-Pt/H-Pt,2.401521954610329,3.402091943618864,2,False,Pt,Pt
+EA_PdPt_rank001_seed22_frame7410,,exclude K-associated + required OH_pair + min nearest_MH_A,44,242,47,86,O45,H9,H48,O-Pd/H-Pt,2.2707206370041573,3.13311593056632,2,False,Pd,Pt
+OPT_PdPt_rank001_seed22_frame3460,,exclude K-associated + required OH_pair + min nearest_MH_A,45,214,35,85,O46,H16,H66,O-Pt/H-Pd,2.2100024998385126,3.162216722361173,2,False,Pt,Pd

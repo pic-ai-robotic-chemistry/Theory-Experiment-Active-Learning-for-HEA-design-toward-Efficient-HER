@@ -1,0 +1,7 @@
+{
+  "H": "mlp",
+  "OH": "resnet",
+  "H2O": "mlp",
+  "s1": "mlp",
+  "s2": "resnet"
+}

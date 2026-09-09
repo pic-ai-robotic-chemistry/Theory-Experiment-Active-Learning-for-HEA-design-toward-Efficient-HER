@@ -1,0 +1,72 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript."
+type: software
+title: "Data and analysis for theory-experiment active learning of high-entropy alloys"
+authors:
+  - family-names: Li
+    given-names: Jinpeng
+  - family-names: Zhang
+    given-names: Baicheng
+  - family-names: Jin
+    given-names: Zongzi
+  - family-names: Luo
+    given-names: Man
+  - family-names: Sun
+    given-names: Zixu
+  - family-names: Li
+    given-names: Conghui
+  - family-names: Guo
+    given-names: Lulu
+  - family-names: Peng
+    given-names: Chenglong
+  - family-names: Ye
+    given-names: Guilin
+  - family-names: Jiang
+    given-names: Wei
+  - family-names: Zhou
+    given-names: Min
+  - family-names: Chen
+    given-names: Linjiang
+  - family-names: Zhu
+    given-names: Zhuoying
+  - family-names: Jiang
+    given-names: Jun
+  - family-names: Liu
+    given-names: Daobin
+preferred-citation:
+  type: article
+  title: "Integrating Theory–Experiment Active Learning and Mechanistic Insights for High-Entropy Alloy Design Toward Efficient Alkaline Hydrogen Evolution"
+  authors:
+    - family-names: Li
+      given-names: Jinpeng
+    - family-names: Zhang
+      given-names: Baicheng
+    - family-names: Jin
+      given-names: Zongzi
+    - family-names: Luo
+      given-names: Man
+    - family-names: Sun
+      given-names: Zixu
+    - family-names: Li
+      given-names: Conghui
+    - family-names: Guo
+      given-names: Lulu
+    - family-names: Peng
+      given-names: Chenglong
+    - family-names: Ye
+      given-names: Guilin
+    - family-names: Jiang
+      given-names: Wei
+    - family-names: Zhou
+      given-names: Min
+    - family-names: Chen
+      given-names: Linjiang
+    - family-names: Zhu
+      given-names: Zhuoying
+    - family-names: Jiang
+      given-names: Jun
+    - family-names: Liu
+      given-names: Daobin
+  journal: ChemRxiv
+  year: 2026
+  doi: 10.26434/chemrxiv.15008410/v1

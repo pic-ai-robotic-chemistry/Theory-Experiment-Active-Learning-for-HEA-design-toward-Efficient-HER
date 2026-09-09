@@ -1,0 +1,35 @@
+{
+  "her_config": {
+    "root": "../data3",
+    "device": "cuda",
+    "elements": ["Au", "Cu", "Pd", "Pt", "Ir"],
+    "proj": "theo-gen",
+    "descriptions": {"theo-tra": "理实迭代&综合采样"},
+    "theo_data_fn": "HER_1000.csv",
+    "v.origin_exp_data_dn": "EXP_{proj}_IDX",
+    "v.exp_data_fn": "HER-exp-{proj}-IDX.csv",
+    "theo_model_fn": "model_highway_nn-theo.pt",
+    "v.model_fn": "model_highway_nn-{proj}_IDX.pt",
+    "tot_model_fn": "model_highway_nn-tot.pt",
+    "v.recommend_perf_fn": "recommend_perf_highway_nn-{proj}_IDX.csv",
+    "v.recommend_div_fn": "recommend_div_highway_nn-{proj}_IDX.csv",
+    "initial_experimental_fn": "initial_experimental.csv",
+    "v.heat_data_fn": "heat_data-{proj}-IDX.npz",
+    "v.heat_scaler_fn": "heat_scaler-{proj}-IDX.pkl",
+    "v.heat_umap_fn": "heat_umap-{proj}-IDX.pkl",
+    "v.normalize_fn": "normalize-{proj}-IDX.json",
+    "fig_dn": "figures"
+  },
+  "her_step_config": {
+    "root": "../data-test-step",
+    "mkdir_auto": false,
+    "device": "cuda",
+    "all_exp_space_fn": "ALL_360_EXP_HER.csv",
+    "init_exp_fn": "HER-EXP-40.csv",
+    "init_theo_fn": "HER_1000.csv",
+    "process_dn": "process_PROJ",
+    "v.model_fn": "{process_dn}/model_PROJ_IDX.pt",
+    "v.model_result_fn": "{process_dn}/result_PROJ_IDX.json",
+    "v.recommend_fn": "{process_dn}/recommend_PROJ_IDX.csv"
+  }
+}

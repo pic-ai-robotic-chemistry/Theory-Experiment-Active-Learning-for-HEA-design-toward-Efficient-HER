@@ -1,0 +1,7 @@
+file,npz_path,n_rows_original,n_frames_selected,n_atoms,n_metals,metal_elements_present
+mace_md_npz/1_k2_seed11.npz,mace_md_npz/1_k2_seed11.npz,69069,1001,305,96,"Au,Cu,Ir,Pd,Pt"
+mace_md_npz/1_k2_seed33.npz,mace_md_npz/1_k2_seed33.npz,69069,1001,305,96,"Au,Cu,Ir,Pd,Pt"
+mace_md_npz/1_k2_seed22.npz,mace_md_npz/1_k2_seed22.npz,69069,1001,305,96,"Au,Cu,Ir,Pd,Pt"
+mace_md_npz/0_k2_seed22.npz,mace_md_npz/0_k2_seed22.npz,69069,1001,305,96,"Au,Cu,Ir,Pd,Pt"
+mace_md_npz/0_k2_seed33.npz,mace_md_npz/0_k2_seed33.npz,69069,1001,305,96,"Au,Cu,Ir,Pd,Pt"
+mace_md_npz/0_k2_seed11.npz,mace_md_npz/0_k2_seed11.npz,69069,1001,305,96,"Au,Cu,Ir,Pd,Pt"

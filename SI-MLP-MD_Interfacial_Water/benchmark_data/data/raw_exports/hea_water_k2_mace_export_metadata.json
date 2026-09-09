@@ -1,0 +1,16 @@
+{
+  "project": "hea_water_k2_mace_mh1_static_disp_n34_gpu",
+  "name_contains": [
+    "hea_water_k2_mace_mh1_static_disp_n34"
+  ],
+  "n_docs_total_in_project": 34,
+  "n_docs_matching_filter": 34,
+  "n_docs_exported": 34,
+  "outputs": {
+    "summary_csv": "hea_water_k2_mace_static_export/hea_water_k2_mace_static_summary.csv",
+    "forces_csv": "hea_water_k2_mace_static_export/hea_water_k2_mace_forces_by_atom.csv",
+    "npz_file": "hea_water_k2_mace_static_export/hea_water_k2_mace_arrays.npz",
+    "debug_csv": "hea_water_k2_mace_static_export/mace_export_extraction_paths.csv"
+  },
+  "note": "MACE static energies and forces exported from atomate2 forcefield/ASE task documents. Forces are in eV/Angstrom."
+}

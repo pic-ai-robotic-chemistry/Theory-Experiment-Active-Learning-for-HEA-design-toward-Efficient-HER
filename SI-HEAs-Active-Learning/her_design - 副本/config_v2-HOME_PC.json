@@ -1,0 +1,11 @@
+{
+  "her_config": {
+    "elements": ["Ir", "Mn", "Cr", "Fe", "Co"],
+    "root": "C:\\Users\\zhang\\OneDrive\\Projects\\TheoExML\\HER\\Code\\her_design\\data_v2",
+    "theo_8M_fn": "her_mace_8M.csv",
+    "ratios_for_theo_fn": "ratios_for_theo_[ITER].csv",
+    "all_ratios_fn": "all_ratios.npy",
+    "result_source_for_theo_fn": "result_source_for_theo_[ITER].csv",
+    "result_for_theo_fn": "result_for_theo_[ITER].csv"
+  }
+}

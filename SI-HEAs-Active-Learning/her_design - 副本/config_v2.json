@@ -1,0 +1,97 @@
+{
+  "basic_config": {
+    "seed": 42,
+    "elements": ["Ir", "Mn", "Cr", "Fe", "Co"],
+    "theo_names": ["H", "OH", "H2O", "s1", "s2"],
+    "exp_col_name": "Overpotential @ 10.0 mA/cm? (after)",
+    "heat_umap_fn": "heat_umap.pkl",
+    "heat_mesh_fn": "heat_mesh.npy",
+    "heat_mesh_2d_fn": "heat_mesh_2d.npy",
+
+    "scaler_x_fn": "ITER-[EI]/scaler_x_[EI]_[TI].pkl",
+    "select_model_results_fn": "ITER-[EI]/select_model_results_[EI]_[TI].tsv",
+    "select_all_model_fig_fn": "ITER-[EI]/select_all_model_[EI]_[TI].jpg",
+    "selected_model_fig_fn": "ITER-[ITER]/selected_model_[ITER].jpg",
+    "models_fn": "ITER-[EI]/model_[MODEL_NAME]_[EI]_[TI].pkl",
+
+    "v.heatmap_fn": "ITER-[ITER]/heatmap_[ITER]_{prefix}.jpg",
+
+    "v.source_results_for_theo_fn": "ITER-[ITER]/source_results_for_theo_[ITER]_{prefix}.csv",
+
+
+    "v.ratios_for_theo_fn": "ITER-[ITER]/ratios_for_theo_[ITER]_{prefix}.csv",
+    "v.ratios_for_exp_fn": "ITER-[ITER]/ratios_for_exp_[ITER]_{prefix}.csv",
+    "v.results_for_exp_fn": "ITER-[ITER]/results_for_exp_[ITER]_{prefix}.csv",
+    "v.results_for_theo_fn": "ITER-[ITER]/results_for_theo_[ITER]_{prefix}.csv",
+    "v.theo_contributions_fn": "ITER-[ITER]/theo_contribution_[ITER]_{prefix}.npy"
+  },
+  "her_config:basic_config": {
+
+    "prefix": "theo_exp",
+    "X_cols": ["Ir", "Mn", "Cr", "Fe", "Co", "H", "OH", "H2O", "s1", "s2"],
+
+    "root": "C:\\Users\\zhang\\OneDrive\\Projects\\TheoExML\\HER\\Code\\her_design\\data_v2_theo_exp",
+    "theo_8M_fn": "her_mace_8M.csv",
+    "all_ratios_fn": "all_ratios.npy",
+    "ratios_for_exp_fn": "ITER-[ITER]/ratios_for_exp_[ITER].csv",
+
+    "ml_for_H_dn": "ml_H",
+    "ml_for_OH_dn": "ml_OH",
+    "ml_for_H2O_dn": "ml_H2O",
+
+    "selected_nn_model_fig_fn": "ITER-[ITER]/selected_nn_model_[ITER].jpg",
+    "v.results_for_exp_fn": "ITER-[ITER]/results_for_exp_[ITER]_{prefix}.csv",
+    "selected_models_fn": "ITER-[ITER]/selected_models.json",
+    "best_model_results_fn": "ITER-[ITER]/best_model_results_for_[TARGET]_[MODEL_NAME].json",
+    "best_model_state_fn": "ITER-[ITER]/best_model_state_for_[TARGET]_[MODEL_NAME].pth",
+    "best_model_fig_fn": "ITER-[ITER]/best_model_fig.jpg"
+  },
+  "her_genetic_config:basic_config": {
+    "prefix": "theo_exp_genetic",
+    "X_cols": ["Ir", "Mn", "Cr", "Fe", "Co", "H", "OH", "H2O", "s1", "s2"],
+    "root": "C:\\Users\\zhang\\OneDrive\\Projects\\TheoExML\\HER\\Code\\her_design\\data_v2_theo_exp_genetic",
+    "theo_8M_fn": "her_mace_8M.csv",
+    "ratios_for_theo_fn": "ITER-[ITER]/ratios_for_theo_[ITER].csv",
+    "all_ratios_fn": "all_ratios.npy",
+    "source_results_for_theo_fn": "ITER-[ITER]/source_results_for_theo_[ITER].csv",
+    "results_for_theo_fn": "ITER-[ITER]/results_for_theo_[ITER].csv",
+
+    "ml_for_H_dn": "ml_H",
+    "ml_for_OH_dn": "ml_OH",
+    "ml_for_H2O_dn": "ml_H2O",
+
+    "selected_nn_model_fig_fn": "ITER-[ITER]/selected_nn_model_[ITER].jpg",
+    "selected_models_fn": "ITER-[ITER]/selected_models.json",
+    "best_model_results_fn": "ITER-[ITER]/best_model_results_for_[TARGET]_[MODEL_NAME].json",
+    "best_model_state_fn": "ITER-[ITER]/best_model_state_for_[TARGET]_[MODEL_NAME].pth",
+    "best_model_fig_fn": "ITER-[ITER]/best_model_fig.jpg"
+  },
+  "her_pure_exp_config:basic_config": {
+    "root": "C:\\Users\\zhang\\OneDrive\\Projects\\TheoExML\\HER\\Code\\her_design\\data_v2_pure_exp",
+    "prefix": "pure_exp",
+    "scaler_x_fn": "ITER-[ITER]/scaler_x_[ITER].pkl",
+    "select_model_results_fn": "ITER-[ITER]/select_model_results_[ITER].tsv",
+    "select_all_model_fig_fn": "ITER-[ITER]/select_all_model_[ITER].jpg",
+    "models_fn": "ITER-[ITER]/model_[MODEL_NAME]_[ITER].pkl"
+  },
+  "her_all_config:basic_config": {
+    "prefix": "all",
+    "X_cols": ["Ir", "Mn", "Cr", "Fe", "Co", "H", "OH", "H2O", "s1", "s2"],
+    "root": "C:\\Users\\zhang\\OneDrive\\Projects\\TheoExML\\HER\\Code\\her_design\\data_v2_all",
+    "theo_8M_fn": "her_mace_8M.csv",
+    "ratios_for_theo_fn": "ITER-[ITER]/ratios_for_theo_[ITER].csv",
+    "all_ratios_fn": "all_ratios.npy",
+    "source_results_for_theo_fn": "ITER-[ITER]/source_results_for_theo_[ITER].csv",
+    "results_for_theo_fn": "ITER-[ITER]/results_for_theo_[ITER].csv",
+
+    "ml_for_H_dn": "ml_H",
+    "ml_for_OH_dn": "ml_OH",
+    "ml_for_H2O_dn": "ml_H2O",
+
+    "selected_nn_model_fig_fn": "ITER-[ITER]/selected_nn_model_[ITER].jpg",
+    "selected_models_fn": "ITER-[ITER]/selected_models.json",
+    "best_model_results_fn": "ITER-[ITER]/best_model_results_for_[TARGET]_[MODEL_NAME].json",
+    "best_model_state_fn": "ITER-[ITER]/best_model_state_for_[TARGET]_[MODEL_NAME].pth",
+    "best_model_fig_fn": "ITER-[ITER]/best_model_fig.jpg"
+  }
+}
