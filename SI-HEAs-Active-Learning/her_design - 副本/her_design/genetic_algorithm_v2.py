@@ -76,7 +76,7 @@ class GeneticAlgorithm:
 
     # 修改fitness函数，现在寻找最小值
     def fitness(self, individual):
-        return -self.predict_performance(individual)  # 注意这里加了负号
+        return self.predict_performance(individual) 
 
     def calculate_diversity_bonus(self, individual, population):
         distances = [np.linalg.norm(individual - other) for other in population]
